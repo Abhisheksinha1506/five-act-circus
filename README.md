@@ -8,6 +8,9 @@ Choose one of four performers and play a five-act show judged by the crowd.
 
 **Play it:** https://five-act-circus.vercel.app
 
+
+![five-act-circus Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Four playable characters** — Clown, Rin, Mimi, and Bram, each with
